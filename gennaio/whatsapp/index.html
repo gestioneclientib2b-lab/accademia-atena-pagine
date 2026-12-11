@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gruppo WhatsApp · Accademia Atena</title>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Gruppo WhatsApp della masterclass · Accademia Atena">
+<meta property="og:description" content="Entra nel gruppo: qui arrivano il link della diretta e il promemoria di lunedì 4 gennaio.">
+<meta property="og:image" content="https://webinar.accademiaatena.it/assets/hero-studenti.jpg">
+<link rel="icon" href="/assets/favicon/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-icon-180x180.png">
+<script>
+/* =====================================================================
+   GRUPPO WHATSAPP ATTIVO: per passare al gruppo successivo si cambia
+   SOLO il link qui sotto e si ricarica questo file su GitHub.
+   Pagina di ringraziamento, W1 ed email A1 puntano sempre a
+   https://webinar.accademiaatena.it/gennaio/whatsapp/ e non si toccano.
+   Storico gruppi (masterclass del 4 gennaio 2027):
+   1) DA INSERIRE
+   ===================================================================== */
+var GRUPPO = "";  // DA INSERIRE: link del gruppo WhatsApp della masterclass di gennaio
+if (GRUPPO) { location.replace(GRUPPO); }   // vuoto = messaggio di attesa (niente ricarica a vuoto)
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FFFFFF;color:#1A2035;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:center;padding:24px 16px;box-sizing:border-box}
+  .box{max-width:420px}
+  img{height:44px;margin-bottom:24px}
+  p{font-size:17px;line-height:1.5;margin:0 0 22px}
+  #attesa,#vai-box{display:none}
+  h1{font-size:22px;line-height:1.3;margin:0 0 12px}
+  a{display:inline-block;background:#25D366;color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:15px 26px;border-radius:12px}
+</style>
+</head>
+<body>
+  <div class="box">
+    <img src="/assets/logo-atena.png" alt="Accademia Atena">
+    <div id="vai-box">
+      <p>Ti sto portando nel gruppo WhatsApp della masterclass.<br>Se non si apre da solo, tocca il pulsante.</p>
+      <a id="vai" href="#">Entra nel gruppo WhatsApp</a>
+    </div>
+    <div id="attesa">
+      <h1>Anno nuovo, metodo nuovo</h1>
+      <p>Il gruppo WhatsApp della masterclass di lunedì 4 gennaio alle 21:00 sta per aprire.<br>Torna su questa pagina tra poco.</p>
+    </div>
+  </div>
+  <script>
+    if (GRUPPO) { document.getElementById('vai').href = GRUPPO; document.getElementById('vai-box').style.display = 'block'; }
+    else { document.getElementById('attesa').style.display = 'block'; }
+  </script>
+</body>
+</html>
